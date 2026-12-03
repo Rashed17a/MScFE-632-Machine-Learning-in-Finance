@@ -1,26 +1,14 @@
-# 📊 MScFE 632 — Machine Learning in Finance
+# MScFE 632 — Machine Learning in Finance
 
 **WorldQuant University | Master of Science in Financial Engineering**
-**Course: 25/05 MScFE 632 Machine Learning in Finance**
 
-[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)](https://jupyter.org/)
-[![Google Colab](https://img.shields.io/badge/Google%20Colab-Open-yellow?logo=googlecolab)](https://colab.research.google.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+**Course:** 25/05 MScFE 632 Machine Learning in Finance | **Cohort:** May 2025
 
 ---
 
-## 📌 Course Overview
+## 📘 Course Overview
 
-This repository contains all **Group Work Projects (GWPs)** completed for **MScFE 632 — Machine Learning in Finance** at **WorldQuant University**. The course covers the theory and practical application of machine learning techniques in financial markets, including unsupervised learning, supervised classification, and deep learning for portfolio optimization.
-
-Each project folder contains:
-
-- 📓 **Technical Colab notebooks** (Team Member A & B)
-- 📄 **Final written report** (PDF)
-- 📋 **Project guideline** (PDF from WQU)
-- 📊 **Dataset** (Excel/CSV files)
-- 📘 **Project-level README.md** with full methodology
+This repository contains all Group Work Projects (GWPs) for the **MScFE 632: Machine Learning in Finance** course at WorldQuant University. The course covers machine-learning methods for finance: regularised regression, clustering and principal components, classification, support vector machines and neural networks, plus hyperparameter tuning, the bias-variance trade-off and ensemble methods.
 
 ---
 
@@ -29,120 +17,91 @@ Each project folder contains:
 ```
 MScFE-632-Machine-Learning-in-Finance/
 │
-├── GWP1/                                          # Unsupervised Learning — Stock Clustering
-│   ├── README.md                                  ✅ Project summary & methodology
-│   ├── GWP1_Team_Member_A.ipynb                   ✅ Notebook — Team Member A
-│   ├── GWP1_Team_Member_B.ipynb                   ✅ Notebook — Team Member B
-│   ├── GWP1_Final_Report.pdf                      ✅ Written non-technical report
-│   ├── Project guideline from WQU 1.pdf           ✅ Project guideline
-│   ├── Primary dataset (combined stock prices).xlsx ✅ Primary dataset
-│   └── Secondary dataset.xlsx                     ✅ Secondary dataset
+├── Project_1/
+│   ├── ML_GWP1_Team_Member_A.ipynb
+│   ├── ML_GWP1_Team_Member_B.ipynb
+│   ├── MScFE632_Machine_Learning_in_Finance_GWP1_Report.pdf
+│   ├── MScFE_632_Machine_Learning_in_Finance_GWP1_Assignment.pdf
+│   ├── combined_data_2008Q4.csv
+│   ├── macro_data.csv
+│   ├── Primary dataset (combined stock prices).xlsx
+│   ├── Secondary dataset.xlsx
+│   └── README.md
 │
-├── GWP2/                                          # Supervised Learning — Market Regime Classification
-│   ├── README.md                                  ✅ Project summary & methodology
-│   ├── GWP2_Team_Member_A.ipynb                   ✅ Notebook — Team Member A
-│   ├── GWP2_Team_Member_B.ipynb                   ✅ Notebook — Team Member B
-│   ├── GWP2_Final_Report.pdf                      ✅ Written non-technical report
-│   ├── Project guideline from WQU 2.pdf           ✅ Project guideline
-│   └── Financial market dataset.xlsx              ✅ Financial market dataset
+├── Project_2/
+│   ├── ML_GWP2_Team_Member_A.ipynb
+│   ├── ML_GWP2_Team_Member_B.ipynb
+│   ├── MScFE632_Machine_Learning_in_Finance_GWP2_Report.pdf
+│   ├── MScFE_632_Machine_Learning_in_Finance_GWP2_Assignment.pdf
+│   ├── combined_data_2020_2024.csv
+│   ├── Financial market dataset.xlsx
+│   └── README.md
 │
-├── GWP3/                                          # Deep Learning — LSTM Portfolio Optimization
-│   ├── README.md                                  ✅ Project summary & methodology
-│   ├── GWP3_Team_Member_A.ipynb                   ✅ Notebook — Team Member A
-│   ├── GWP3_Team_Member_B.ipynb                   ✅ Notebook — Team Member B
-│   ├── GWP3_Final_Report.pdf                      ✅ Written non-technical report
-│   └── Project guideline from WQU 3.pdf           ✅ Project guideline
+├── Project_3/
+│   ├── ML_GWP3_Team_Member_A.ipynb
+│   ├── ML_GWP3_Team_Member_B.ipynb
+│   ├── MScFE632_Machine_Learning_in_Finance_GWP3_Report.pdf
+│   ├── MScFE_632_Machine_Learning_in_Finance_GWP3_Assignment.pdf
+│   ├── combined_data_2020_2024.csv
+│   └── README.md
 │
-└── README.md                                      ✅ Main repository overview (this file)
+└── README.md
 ```
 
 ---
 
-## 📁 Group Work Projects
+## 📂 Projects
 
-### 🔵 GWP 1 — Unsupervised Learning: Stock Clustering in Financial Markets
+### [Project 1 — Regularised Regression, Clustering & PCA](./Project_1/)
 
-> **Topic:** Applying K-Means & Hierarchical Clustering to identify stock market groupings and sector patterns during the 2008 Financial Crisis.
+**Topic:** Alpha-research toolkit: penalised regression and unsupervised learning on stock data around the 2008 crisis.
 
-| Resource | Link |
-|---|---|
-| 📘 Project README | [GWP1/README.md](./GWP1/README.md) |
-| 🧑‍💻 Notebook — Team Member A | [GWP1_Team_Member_A.ipynb](./GWP1/GWP1_Team_Member_A.ipynb) |
-| 👤 Notebook — Team Member B | [GWP1_Team_Member_B.ipynb](./GWP1/GWP1_Team_Member_B.ipynb) |
-| 📄 Final Report | [GWP1_Final_Report.pdf](./GWP1/GWP1_Final_Report.pdf) |
-| 📋 Guideline | [Project guideline from WQU 1.pdf](<./GWP1/Project guideline from WQU 1.pdf>) |
-| 📊 Primary Dataset | [Primary dataset (combined stock prices).xlsx](<./GWP1/Primary dataset (combined stock prices).xlsx>) |
-| 📊 Secondary Dataset | [Secondary dataset.xlsx](./GWP1/Secondary%20dataset.xlsx) |
-
-**Key Methods:** K-Means Clustering · Hierarchical Clustering · Dendrogram · PCA · Silhouette Score
+**Key Topics:**
+- LASSO regression
+- k-means and hierarchical clustering
+- Principal component analysis (PCA)
+- Advantages, disadvantages, equations and features of each method
 
 ---
 
-### 🟢 GWP 2 — Supervised Learning: Market Regime Classification with SVM
+### [Project 2 — LDA, Support Vector Machines & Neural Networks](./Project_2/)
 
-> **Topic:** Using Support Vector Machines (SVM) to classify and predict financial market regimes (bull/bear/neutral) from engineered features.
+**Topic:** Advanced classification methods for predicting market moves.
 
-| Resource | Link |
-|---|---|
-| 📗 Project README | [GWP2/README.md](./GWP2/README.md) |
-| 🧑‍💻 Notebook — Team Member A | [GWP2_Team_Member_A.ipynb](./GWP2/GWP2_Team_Member_A.ipynb) |
-| 👤 Notebook — Team Member B | [GWP2_Team_Member_B.ipynb](./GWP2/GWP2_Team_Member_B.ipynb) |
-| 📄 Final Report | [GWP2_Final_Report.pdf](./GWP2/GWP2_Final_Report.pdf) |
-| 📋 Guideline | [Project guideline from WQU 2.pdf](<./GWP2/Project guideline from WQU 2.pdf>) |
-| 📊 Dataset | [Financial market dataset.xlsx](<./GWP2/Financial market dataset.xlsx>) |
-
-**Key Methods:** SVM · Feature Engineering · TimeSeriesSplit CV · ROC-AUC · Backtesting
+**Key Topics:**
+- Linear discriminant analysis (LDA)
+- Support vector machines (SVM)
+- Neural networks (LSTM)
+- Time-series validation and feature engineering
 
 ---
 
-### 🟠 GWP 3 — Deep Learning: LSTM-Based Portfolio Optimization
+### [Project 3 — Hyperparameter Tuning, Bias-Variance & Ensembles](./Project_3/)
 
-> **Topic:** LSTM networks + Random Forest signals for adaptive portfolio weight allocation and time-series forecasting.
+**Topic:** Making the models reliable: tuning, out-of-sample performance and combining models.
 
-| Resource | Link |
-|---|---|
-| 📙 Project README | [GWP3/README.md](./GWP3/README.md) |
-| 🧑‍💻 Notebook — Team Member A | [GWP3_Team_Member_A.ipynb](./GWP3/GWP3_Team_Member_A.ipynb) |
-| 👤 Notebook — Team Member B | [GWP3_Team_Member_B.ipynb](./GWP3/GWP3_Team_Member_B.ipynb) |
-| 📄 Final Report | [GWP3_Final_Report.pdf](./GWP3/GWP3_Final_Report.pdf) |
-| 📋 Guideline | [Project guideline from WQU 3.pdf](<./GWP3/Project guideline from WQU 3.pdf>) |
-
-**Key Methods:** LSTM · PyTorch · Random Forest Signals · Reinforcement Learning Env · Bayesian Hyperparameter Optimization
+**Key Topics:**
+- Hyperparameter optimisation
+- Bias-variance trade-off (in-sample vs. out-of-sample)
+- Ensemble methods
+- Applied to SVM and LSTM models
 
 ---
 
-## 🛠️ Technologies & Libraries
+## 🛠️ Technologies Used
 
-| Category | Tools |
-|---|---|
-| Language | Python 3.x |
-| Environment | Google Colab / Jupyter Notebook |
-| Data Manipulation | pandas, NumPy |
-| Visualization | Matplotlib, Seaborn |
-| Machine Learning | scikit-learn, scikit-optimize |
-| Deep Learning | PyTorch (torch, nn, optim) |
-| Finance | yfinance, custom portfolio environments |
-
----
-
-## 📚 Course Information
-
-| Field | Details |
-|---|---|
-| University | WorldQuant University (WQU) |
-| Program | Master of Science in Financial Engineering (MScFE) |
-| Course Code | MScFE 632 |
-| Course Name | Machine Learning in Finance |
-| Cohort | 25/05 |
-| Projects | GWP1 · GWP2 · GWP3 |
+- **Python** (NumPy, pandas, SciPy, Matplotlib, seaborn)
+- **scikit-learn / scikit-optimize** — machine learning and hyperparameter tuning
+- **PyTorch** — neural networks
+- **SHAP** — model interpretability
+- **yfinance** — market data
+- **Google Colab** — interactive notebooks
 
 ---
 
 ## 👤 Author
 
-**MD RASHEDUL ISLAM RASEL**
-MScFE Student — WorldQuant University
+**MD RASHEDUL ISLAM RASEL** | WorldQuant University MScFE Student
 
-[![GitHub](https://img.shields.io/badge/GitHub-Rashed17a-black?logo=github)](https://github.com/Rashed17a)
-
-> *This repository is maintained for academic and portfolio purposes.*
+[![GitHub](https://img.shields.io/badge/GitHub-Rashed17a-181717?logo=github)](https://github.com/Rashed17a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rashedul--islam--427813190-0077B5?logo=linkedin)](https://www.linkedin.com/in/rashedul-islam-427813190)
